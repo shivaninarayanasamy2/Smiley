@@ -23,8 +23,6 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 ```
-
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
